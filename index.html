@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Climate+Crisis:YEAR@1979&family=Indie+Flower&family=Mouse+Memoirs&display=swap" rel="stylesheet">
+    <title>StreamIt</title>
+</head>
+<body>
+
+<div class="mainPage">
+    <div class="heroSection">
+        <h1>Welcome to <span class="brand-name">StreamIt</span></h1>
+        <p>------------------------------------------------------------------</p>
+        <p>Your one-stop destination for streaming muziq whilst relaxing.</p>
+        <button onclick="window.location.href='movies.html'" class="btn-style">Listen Now</button>
+        <button onclick="window.location.href='tvshows.html'" class="btn-style">Learn More</button>
+    </div>
+
+    <div class="streamArea column">   
+        <div class="column columnOne">
+            <h2 class="songTitle"></h2>
+            <p class="artistName"></p>
+
+            <span class="progressbar"></span>
+            <span class="volume"></span>
+            <div class="btn">
+                <button class="playBtn btn-style">Play</button>
+                <button class="pauseBtn btn-style">Pause</button>
+                <button class="nextBtn btn-style">Next</button>
+                <button class="prevBtn btn-style">Previous</button>
+            </div>
+        </div>
+
+
+          <div class="column columnTwo">
+
+           <div class="playlist">
+                <h3>Playlist</h3>
+                <ul class="playlistItems">
+                    <!-- Playlist items will be dynamically added here -->
+                </ul>
+           </div> 
+            
+        </div>
+    </div>
+
+    <div class="Footer">
+        <p>&copy; 2024 <span class="brand-name">StreamIt.</span> All rights reserved.</p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
